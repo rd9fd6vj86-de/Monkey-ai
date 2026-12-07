@@ -1,0 +1,11 @@
+{
+  "name": "Monkey AI",
+  "short_name": "Monkey AI",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f1fb",
+  "theme_color": "#21163d",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": []
+}
